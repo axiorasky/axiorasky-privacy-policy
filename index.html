@@ -27,7 +27,7 @@
     <header>
       <div class="meta">AxioraSky · Legenda Go</div>
       <h1>Política de Privacidade</h1>
-      <div class="meta">Última atualização: 4 de dezembro de 2026</div>
+      <div class="meta">Última atualização: 8 de dezembro de 2026</div>
     </header>
 
     <section class="notice" aria-labelledby="aplicativo-responsavel">
@@ -66,20 +66,19 @@
         <li>sessões do Modo Qualidade;</li>
         <li>último resultado preparado para recuperação ou exportação;</li>
         <li>recibos e identificadores internos de operações;</li>
-        <li>reservas, commits e histórico operacional; e</li>
+        <li>registros de operações e histórico operacional; e</li>
         <li>preferências e dados temporários necessários ao funcionamento.</li>
       </ul>
-      <p>Uma exportação concluída pode limpar a sessão editável e o último resultado quando todas as etapas de limpeza forem bem-sucedidas. Isso não significa que todo registro operacional seja automaticamente apagado após cada exportação.</p>
+      <p>A exportação não apaga automaticamente o resultado concluído: ele permanece disponível para nova exportação até o usuário escolher Nova tradução. Alguns registros operacionais podem continuar armazenados para recuperação e integridade.</p>
       <p>A limpeza dos dados do aplicativo nas configurações do Android ou sua desinstalação remove os dados privados locais de acordo com o funcionamento do sistema.</p>
     </section>
 
     <section class="notice" aria-labelledby="traducoes">
-      <h2 id="traducoes">6. Franquia diária e anúncios recompensados</h2>
-      <p>A versão comercial 1.0.4 oferece três traduções concluídas gratuitamente por dia. A franquia é renovada de acordo com o dia local e seu estado é mantido no banco privado do aplicativo.</p>
-      <p>Depois da terceira tradução do dia, cada tradução adicional exige que o usuário escolha assistir a um anúncio recompensado. A tradução é liberada somente quando o SDK publicitário confirma a recompensa. Fechar o anúncio antes da recompensa, falha de carregamento, cancelamento ou indisponibilidade não libera a tradução.</p>
-      <p>A autorização recompensada é vinculada localmente à solicitação e ao conteúdo, possui uso único e é consumida após a conclusão validada. Uma falha técnica pode preservar uma tentativa para o mesmo conteúdo, sem criar crédito genérico ou reutilizável.</p>
-      <p>Para adultos elegíveis à publicidade, as três traduções gratuitas não dependem da aceitação de publicidade personalizada. Se não for legal ou tecnicamente possível solicitar um anúncio, a tradução adicional permanecerá indisponível até nova tentativa ou renovação da franquia.</p>
-      <p>Para usuários classificados localmente nas faixas abaixo de 13 anos, 13 a 15 anos ou 16 a 17 anos, a publicidade e a quota diária são desativadas; as traduções permanecem disponíveis sem exigir anúncio recompensado. O público-alvo declarado do aplicativo começa aos 13 anos.</p>
+      <h2 id="traducoes">6. Modalidades gratuita e Premium</h2>
+      <p>Na versão 1.0.9/10111, o Modo Rápido oferece traduções ilimitadas para todos os usuários, sem limite diário. Na modalidade gratuita, a tela principal pode exibir um banner adaptativo. Após um resultado concluído, um intersticial pode ser apresentado somente quando o usuário toca em Nova tradução, sujeito à frequência configurada, ao consentimento aplicável e à disponibilidade do anúncio. A tradução não depende da disponibilidade de anúncios.</p>
+      <p>O Modo Qualidade é exclusivo do Premium. O aplicativo não exige anúncio para liberar traduções adicionais.</p>
+      <p>O Premium é uma assinatura anual oferecida pelo Google Play Billing, com produto <code>legendago_premium</code> e plano <code>annual</code>. Durante a vigência, os Modos Rápido e Qualidade são ilimitados e o aplicativo não exibe banner nem intersticial. O preço localizado, a duração e as condições da compra são apresentados pelo Google Play antes da confirmação.</p>
+      <p>O aplicativo consulta o Google Play para verificar e restaurar compras e atualizar os benefícios de acordo com o estado conhecido da assinatura. Após a expiração confirmada, retorna à modalidade gratuita. Uma preferência local isolada não concede Premium permanente. Sem backend próprio de compras, a atualização do estado pode depender de uma nova consulta ao Google Play, especialmente após períodos offline.</p>
     </section>
 
     <section aria-labelledby="ml-kit">
@@ -118,21 +117,20 @@
         <li>endereço IP, que pode ser usado para estimar localização aproximada;</li>
         <li>interações com o aplicativo e com anúncios, como inicialização, toques e visualizações de vídeo;</li>
         <li>registros de falhas, tempo de inicialização, travamentos, consumo de energia e outros diagnósticos ou dados de desempenho;</li>
-        <li>Advertising ID, App Set ID e outros identificadores técnicos ou relacionados à instalação e, quando aplicável, à conta do dispositivo.</li>
+        <li>App Set ID e outros identificadores técnicos ou relacionados à instalação e, quando aplicável, à conta do dispositivo. O release 1.0.9 não solicita a permissão <code>AD_ID</code>.</li>
       </ul>
       <p>Esses dados podem ser utilizados para publicidade, análise, medição, segurança, conformidade e prevenção de fraudes. O Legenda Go não envia ao Mobile Ads ou ao UMP o texto dos arquivos de legenda para selecionar anúncios.</p>
-      <p>O aplicativo pode exibir um banner adaptativo na parte inferior da tela principal. O anúncio recompensado somente é solicitado após ação explícita do usuário quando a franquia gratuita já terminou.</p>
+      <p>Na modalidade gratuita, o banner adaptativo pode aparecer na parte inferior da tela principal. O intersticial é avaliado somente na saída de um resultado concluído, quando o usuário toca em Nova tradução, respeitando a frequência local e a disponibilidade do anúncio. Nenhum desses formatos é exibido durante o Premium.</p>
       <p>A versão exata dos componentes internos usados pelos SDKs pode mudar quando as dependências forem atualizadas. Esta política deverá ser revista em atualizações relevantes.</p>
     </section>
 
     <section aria-labelledby="consentimento">
-      <h2 id="consentimento">9. Consentimento, adolescentes e opções de privacidade</h2>
+      <h2 id="consentimento">9. Consentimento, publicidade restrita e opções de privacidade</h2>
       <p>O UMP consulta o Google para verificar quais mensagens e escolhas de privacidade são exigidas na região do usuário. Quando aplicável, o formulário é apresentado antes das solicitações de anúncios, e o aplicativo respeita o resultado de <code>canRequestAds()</code>. Uma opção para rever escolhas de privacidade é exibida nas Configurações quando o próprio UMP informa que ela é necessária.</p>
-      <p>Antes de inicializar publicidade, o aplicativo solicita uma data de nascimento por meio de uma triagem etária neutra. A data é processada somente no aparelho e não é armazenada. O aplicativo guarda apenas uma das classificações necessárias ao tratamento local — abaixo de 13 anos, 13 a 15 anos, 16 a 17 anos ou 18 anos ou mais — e, para as faixas não adultas, uma data de reavaliação periódica que não contém a data de nascimento.</p>
-      <p>Usuários menores de 18 anos não inicializam Mobile Ads ou UMP e não recebem banner ou anúncio recompensado. Usuários com 18 anos ou mais podem receber publicidade depois das verificações aplicáveis do UMP. Todas as solicitações habilitadas usam tratamento publicitário não personalizado e conteúdo limitado à classificação digital <code>T</code> ou inferior; sinais de privacidade mais restritivos continuam prevalecendo.</p>
-      <p>O aplicativo não solicita nome, conta ou login para a triagem ou para selecionar publicidade. A triagem não substitui outras obrigações regionais eventualmente aplicáveis.</p>
-      <p>Recusar ou não fornecer consentimento para determinadas finalidades não remove as três traduções gratuitas. Anúncios não personalizados ainda podem usar identificadores ou armazenamento local para finalidades permitidas, como limitação de frequência, relatórios agregados, segurança e prevenção de fraude, conforme a legislação e as escolhas aplicáveis.</p>
-      <p>O aplicativo não utiliza Firebase Authentication, Firebase Analytics ou Crashlytics no release oficial e não oferece compras ou assinaturas.</p>
+      <p>O aplicativo não solicita data de nascimento, idade, nome, conta ou login para selecionar publicidade. A antiga classificação etária local deixa de autorizar ou restringir anúncios.</p>
+      <p>Todas as solicitações publicitárias habilitadas usam tratamento <code>CHILD</code>, publicidade não personalizada, ausência de remarketing e conteúdo limitado à classificação digital <code>G</code>. A permissão de identificador de publicidade é removida, e sinais de privacidade mais restritivos continuam prevalecendo.</p>
+      <p>Recusar ou não fornecer consentimento para determinadas finalidades não remove as traduções ilimitadas do Modo Rápido. Anúncios restritos ainda podem usar dados técnicos ou armazenamento local para finalidades permitidas, como limitação de frequência, relatórios agregados, segurança e prevenção de fraude, conforme a legislação e as escolhas aplicáveis.</p>
+      <p>O aplicativo não utiliza Firebase Authentication, Firebase Analytics ou Crashlytics no release oficial. A assinatura Premium utiliza o sistema de faturamento do Google Play. O aplicativo consulta dados de produto, oferta e estado da compra necessários à concessão e restauração dos benefícios; o pagamento é processado pelo Google Play, sem backend de cobrança da AxioraSky.</p>
     </section>
 
     <section aria-labelledby="backup">
@@ -169,7 +167,7 @@
       <p>Dependendo da legislação aplicável, o usuário pode solicitar informações, correção, oposição ou exclusão de dados sob responsabilidade da AxioraSky por meio de <a href="mailto:axiorasky@gmail.com">axiorasky@gmail.com</a>.</p>
       <p>Como o aplicativo não possui conta ou backend próprio com conteúdo de legendas, a maior parte do conteúdo fica sob controle direto do usuário no dispositivo.</p>
       <p>Para dados tratados pelo Google, também se aplicam os canais, controles e políticas desse provedor.</p>
-      <p>O usuário pode redefinir ou excluir o Advertising ID nas configurações de privacidade do Android e, quando o UMP exigir, rever suas escolhas nas opções de privacidade do aplicativo.</p>
+      <p>O release 1.0.9 não solicita a permissão de identificador de publicidade <code>AD_ID</code>. Quando o UMP exigir, o usuário pode rever suas escolhas nas opções de privacidade do aplicativo. A assinatura pode ser gerenciada pelos controles do Google Play.</p>
     </section>
 
     <section aria-labelledby="referencias">
@@ -181,6 +179,7 @@
         <li><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener noreferrer">Divulgação de dados do Google Mobile Ads para o Google Play</a></li>
         <li><a href="https://developers.google.com/admob/android/privacy" rel="noopener noreferrer">Configuração de privacidade e UMP no Android</a></li>
         <li><a href="https://developers.google.com/admob/android/targeting" rel="noopener noreferrer">Tratamento etário e classificação de conteúdo dos anúncios</a></li>
+        <li><a href="https://developer.android.com/google/play/billing" rel="noopener noreferrer">Sistema de faturamento do Google Play</a></li>
         <li><a href="https://policies.google.com/privacy" rel="noopener noreferrer">Política de Privacidade do Google</a></li>
         <li><a href="https://support.google.com/googleplay/android-developer/answer/10787469?hl=pt-BR" rel="noopener noreferrer">Segurança dos dados do Google Play</a></li>
       </ul>
@@ -189,7 +188,7 @@
     <section aria-labelledby="alteracoes">
       <h2 id="alteracoes">15. Alterações desta política</h2>
       <p>Esta política poderá ser atualizada quando o aplicativo, seus SDKs, suas práticas ou os requisitos legais e das lojas mudarem.</p>
-      <p>A versão 1.0.3, distribuída anteriormente, permanece sem Mobile Ads, UMP, banner, rewarded ou quota diária. As disposições publicitárias desta atualização aplicam-se à versão comercial 1.0.4 e posteriores que incluam essa infraestrutura.</p>
+      <p>Esta política descreve a configuração comercial da versão 1.0.9/10111: Modo Rápido ilimitado, banner e intersticial sujeitos às regras aplicáveis, Modo Qualidade Premium e assinatura anual pelo Google Play.</p>
       <p>Novas funcionalidades de autenticação, sincronização, publicidade ou coleta adicional somente deverão ser disponibilizadas depois da atualização correspondente desta política e das declarações aplicáveis.</p>
     </section>
   </main>
